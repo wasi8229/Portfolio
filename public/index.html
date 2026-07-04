@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Fixed 3D backgrounds -->
+  <canvas id="earth-canvas"></canvas>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-badge" id="logo-badge">MW</span>
+        <span class="logo-name" id="nav-name">Your Name</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" id="cv-btn" class="btn-outline small">↓ CV</a>
+        <a href="/login" id="admin-btn" class="btn-admin" title="Admin Settings">⚙</a>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-text reveal">
+        <p class="greeting" id="greeting">Hello!</p>
+        <h1 class="hero-title">
+          <span id="title-line1">I'm</span><br>
+          <span id="title-line2" class="gradient-text">Name</span>
+        </h1>
+        <p class="hero-role">
+          <span id="role-green" class="green-text">Cybersecurity</span>
+          <span id="role-green-suffix"></span>
+          <span id="role-blue" class="blue-text"></span>
+        </p>
+        <p class="hero-bio" id="hero-bio">Bio goes here.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary" id="primary-btn">View My Work →</a>
+          <a href="#contact" class="btn-outline" id="secondary-btn">Let's Connect ➤</a>
+        </div>
+        <div class="hero-social" id="hero-social"></div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-photo-wrap tilt-3d">
+          <img id="hero-photo" src="/uploads/hero-default.jpeg" alt="Profile">
+        </div>
+
+        <div class="floating-card card-tl" id="floating-card-0" data-tilt></div>
+        <div class="floating-card card-bl" id="floating-card-1" data-tilt></div>
+
+        <div class="side-card side-top" id="side-card-0" data-tilt></div>
+        <div class="side-card side-bottom" id="side-card-1" data-tilt></div>
+      </div>
+    </div>
+
+    <div class="stats-bar reveal" id="stats-bar"></div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+    <p class="section-text reveal" id="about-text"></p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+    <div class="skills-grid" id="skills-grid"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <h2 class="section-title reveal">My <span class="gradient-text">Projects</span></h2>
+    <div class="cards-grid" id="projects-grid"></div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section alt" id="services">
+    <h2 class="section-title reveal">My <span class="gradient-text">Services</span></h2>
+    <div class="cards-grid" id="services-grid"></div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <h2 class="section-title reveal">My <span class="gradient-text">Certifications</span></h2>
+    <div class="cards-grid" id="certifications-grid"></div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section alt" id="achievements">
+    <h2 class="section-title reveal">My <span class="gradient-text">Achievements</span></h2>
+    <div class="cards-grid" id="achievements-grid"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <h2 class="section-title reveal">My <span class="gradient-text">Education</span></h2>
+    <div class="timeline" id="education-timeline"></div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="section alt" id="notes">
+    <h2 class="section-title reveal">My <span class="gradient-text">Notes</span></h2>
+    <div class="cards-grid" id="notes-grid"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <h2 class="section-title reveal" id="contact-heading">Let's <span class="gradient-text">Connect</span></h2>
+    <p class="section-text reveal" id="contact-text"></p>
+    <div class="hero-social reveal" id="contact-social"></div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <span id="footer-name">Portfolio</span>. Built with 3D & love.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="/js/earth.js"></script>
+  <script src="/js/particles.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

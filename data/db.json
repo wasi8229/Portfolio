@@ -1,0 +1,188 @@
+{
+  "auth": {
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  "profile": {
+    "logoText": "MW",
+    "name": "Syed Muhammad Wasi",
+    "greeting": "ASSALAMU ALAIKUM! 👋",
+    "titleLine1": "I'm Syed",
+    "titleLine2": "Muhammad Wasi",
+    "roleGreen": "Cybersecurity",
+    "roleGreenSuffix": "Enthusiast &",
+    "roleBlue": "Web/App Developer",
+    "bio": "BS Software Engineering student with a passion for Cyber Security, ethical hacking, and building modern web & mobile applications. I love turning ideas into secure, user-friendly digital solutions.",
+    "heroImage": "/uploads/1783143154232-240588011.png",
+    "cvFile": "",
+    "primaryBtnText": "View My Work",
+    "secondaryBtnText": "Let's Connect",
+    "social": {
+      "github": "https://github.com/",
+      "linkedin": "https://linkedin.com/",
+      "email": "mailto:someone@example.com",
+      "whatsapp": "https://wa.me/0000000000"
+    }
+  },
+  "floatingCards": [
+    {
+      "id": "card1",
+      "title": "Web Development",
+      "icon": "code",
+      "code": "const developer = {\n  name: \"Syed Muhammad Wasi\",\n  passion: [\"Cyber Security\",\n  \"Web Development\",\n  \"App Development\"],\n  skills: [\"React\", \"Next.js\",\n  \"Node.js\", \"Python\"],\n  goal: \"Secure the web,\n  build the future\"\n};"
+    },
+    {
+      "id": "card2",
+      "title": "Currently Learning",
+      "icon": "book",
+      "items": [
+        "Advanced Penetration Testing",
+        "Cloud Security",
+        "Next.js & TypeScript",
+        "Mobile App Security"
+      ]
+    }
+  ],
+  "sideCards": [
+    {
+      "id": "side1",
+      "title": "Cyber Security",
+      "icon": "shield",
+      "items": [
+        "Ethical Hacking",
+        "Network Security",
+        "Penetration Testing",
+        "Security Analysis"
+      ]
+    },
+    {
+      "id": "side2",
+      "title": "App Development",
+      "icon": "react",
+      "items": [
+        "React Native",
+        "Firebase",
+        "API Integration",
+        "Cross Platform"
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "icon": "grad",
+      "title": "BS Software Engineering",
+      "subtitle": "Student"
+    },
+    {
+      "icon": "shield",
+      "title": "Cyber Security",
+      "subtitle": "Passionate Learner"
+    },
+    {
+      "icon": "code",
+      "title": "Web & App Developer",
+      "subtitle": "Building Solutions"
+    },
+    {
+      "icon": "briefcase",
+      "title": "Internship",
+      "subtitle": "CodeAlpha"
+    }
+  ],
+  "about": {
+    "heading": "About Me",
+    "text": "I'm a BS Software Engineering student who loves exploring the world of Cyber Security and building modern, secure web and mobile applications. I enjoy learning new technologies and turning ideas into real digital products."
+  },
+  "skills": [
+    {
+      "name": "JavaScript",
+      "level": 85
+    },
+    {
+      "name": "React / Next.js",
+      "level": 80
+    },
+    {
+      "name": "Node.js",
+      "level": 75
+    },
+    {
+      "name": "Python",
+      "level": 70
+    },
+    {
+      "name": "Ethical Hacking",
+      "level": 65
+    },
+    {
+      "name": "Network Security",
+      "level": 70
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Sample Project One",
+      "description": "Replace this with a real project description from the admin panel.",
+      "image": "/uploads/1783142494653-763911765.jpeg",
+      "link": "#",
+      "tags": [
+        "React",
+        "Node.js"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Modern, responsive websites and web apps.",
+      "icon": "code"
+    },
+    {
+      "title": "App Development",
+      "description": "Cross platform mobile apps with React Native.",
+      "icon": "react"
+    },
+    {
+      "title": "Security Analysis",
+      "description": "Penetration testing and vulnerability assessment.",
+      "icon": "shield"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "c1",
+      "title": "Sample Certificate",
+      "issuer": "Issuer Name",
+      "date": "2025",
+      "file": ""
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a1",
+      "title": "Sample Achievement",
+      "description": "Describe your achievement here.",
+      "date": "2025"
+    }
+  ],
+  "education": [
+    {
+      "id": "e1",
+      "degree": "BS Software Engineering",
+      "institute": "Your University",
+      "year": "2023 - 2027"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "title": "Welcome Note",
+      "content": "This is a sample note. Edit or delete it from the admin dashboard.",
+      "date": "2026-07-04"
+    }
+  ],
+  "contact": {
+    "heading": "Let's Connect",
+    "text": "Feel free to reach out for collaborations or just a friendly chat."
+  }
+}

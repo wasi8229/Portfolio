@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+  <canvas id="particle-canvas"></canvas>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>⚙ Dashboard</h2>
+      <button class="admin-nav-btn active" data-tab="profile">👤 Profile / Hero</button>
+      <button class="admin-nav-btn" data-tab="cards">🗂 Hero Cards</button>
+      <button class="admin-nav-btn" data-tab="stats">📊 Stats Bar</button>
+      <button class="admin-nav-btn" data-tab="about">ℹ️ About</button>
+      <button class="admin-nav-btn" data-tab="skills">💪 Skills</button>
+      <button class="admin-nav-btn" data-tab="projects">🚀 Projects</button>
+      <button class="admin-nav-btn" data-tab="services">🛠 Services</button>
+      <button class="admin-nav-btn" data-tab="certifications">📜 Certifications</button>
+      <button class="admin-nav-btn" data-tab="achievements">🏆 Achievements</button>
+      <button class="admin-nav-btn" data-tab="education">🎓 Education</button>
+      <button class="admin-nav-btn" data-tab="notes">📝 Notes</button>
+      <button class="admin-nav-btn" data-tab="contact">📬 Contact</button>
+      <div class="divider"></div>
+      <button class="admin-nav-btn" data-tab="security">🔐 Security</button>
+      <div class="divider"></div>
+      <a href="/" class="admin-nav-btn" style="text-decoration:none;">🌐 View Live Site</a>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <h1 id="panel-heading">Profile / Hero</h1>
+        <button class="logout-btn" id="logout-btn">Logout</button>
+      </div>
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/particles.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

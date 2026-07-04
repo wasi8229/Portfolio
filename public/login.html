@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="auth-body">
+  <canvas id="particle-canvas"></canvas>
+  <div class="auth-card reveal visible">
+    <div class="logo-badge" style="margin: 0 auto 18px;">🔒</div>
+    <h1>Admin Login</h1>
+    <p class="auth-sub">Enter the password to manage your portfolio</p>
+    <form id="login-form">
+      <input type="password" id="password" placeholder="Password" autofocus required>
+      <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Login →</button>
+    </form>
+    <p id="error-msg" class="auth-error"></p>
+    <a href="/" class="back-link">← Back to portfolio</a>
+  </div>
+
+  <script src="/js/particles.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
